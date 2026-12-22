@@ -42,6 +42,7 @@ PRs welcome — if you find a broken link or want to add a source, open an issue
 | [x36xhzz.m3u8](https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8) | VOD | Mux | Big Buck Bunny, multi-bitrate; hls.js demo default |
 | [angel-one-hls/hls.m3u8](https://storage.googleapis.com/shaka-demo-assets/angel-one-hls/hls.m3u8) | VOD | Shaka demo assets | Angel One, multi-audio |
 | [channel1.isml/.m3u8](https://demo.unified-streaming.com/k8s/low-latency/stable/channel1/channel1.isml/.m3u8) | Live | Unified Streaming | Low-latency live origin |
+| [hls/master.m3u8](https://xxf.app/samples/hls/master.m3u8) | VOD | [XXF Tools](https://xxf.app/tools/m3u8-player/#sample-adaptive) | 13 s test pattern, 180p/360p, aligned 6 + 6 + 1 s segments, silent audio |
 
 ---
 
